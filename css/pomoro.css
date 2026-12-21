@@ -1,0 +1,180 @@
+/* Pomoro Stitch case-study layout. Other case studies keep css/case-study.css. */
+
+.pomoro-page {
+  background: #F8F2D8;
+  color: #1400C4;
+}
+
+.pomoro-main {
+  flex: 1;
+}
+
+.pomoro-gallery.gallery {
+  display: block;
+  gap: 0;
+  background: #FFFCF3;
+  border: 1px solid #1400C4;
+}
+
+.pomoro-gallery .gallery-viewport {
+  background: #E9E3C9;
+  border: 0;
+}
+
+.pomoro-gallery .gallery-track {
+  gap: 16px;
+  scroll-snap-type: x mandatory;
+}
+
+.pomoro-gallery .gallery-slide {
+  flex: 0 0 92%;
+  scroll-snap-align: start;
+  min-height: 0;
+  padding: 0;
+  background: #E9E3C9;
+}
+
+.pomoro-gallery .gallery-slide img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  aspect-ratio: 16 / 10;
+  max-height: 540px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pomoro-gallery .gallery-slide[data-crop="photoshoot"] img {
+  object-position: 50% 48%;
+}
+
+.pomoro-gallery .gallery-slide[data-crop="jars"] img {
+  object-position: 50% 42%;
+}
+
+.pomoro-gallery .gallery-slide[data-crop="pasta"] img {
+  object-position: 50% 42%;
+}
+
+.pomoro-gallery .gallery-slide[data-crop="table"] img {
+  object-position: 50% 58%;
+}
+
+.pomoro-gallery .gallery-slide[data-crop="edit"] img {
+  object-position: 50% 38%;
+}
+
+.pomoro-gallery .gallery-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  border-top: 1px solid #1400C4;
+  background: #FFFCF3;
+}
+
+.pomoro-gallery-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  flex: 1 1 16rem;
+}
+
+.pomoro-gallery-caption {
+  margin: 0;
+  color: #333120;
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  line-height: 25px;
+}
+
+.pomoro-gallery-tag {
+  margin: 0;
+  color: #1400C4;
+  font-family: Manrope, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.pomoro-gallery-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.pomoro-gallery .gallery-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pomoro-gallery .gallery-status {
+  color: #1400C4;
+}
+
+.pomoro-gallery .gallery-indicators {
+  display: none;
+}
+
+.pomoro-gallery .gallery-button {
+  width: 40px;
+  min-width: 40px;
+  height: 40px;
+  min-height: 40px;
+  padding: 0;
+  background: #F8F2D8;
+}
+
+.pomoro-gallery .gallery-button .material-symbols-outlined {
+  font-size: 16px;
+}
+
+@media (min-width: 640px) {
+  .pomoro-gallery .gallery-indicators {
+    display: flex;
+  }
+}
+
+@media (min-width: 768px) {
+  .pomoro-gallery .gallery-slide {
+    flex-basis: 94%;
+  }
+
+  .pomoro-gallery .gallery-slide img {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (min-width: 1280px) {
+  .pomoro-page .lg\:col-span-8 {
+    grid-column: span 7 / span 7;
+  }
+
+  .pomoro-page aside.grid {
+    grid-column: span 5 / span 5;
+    grid-template-columns: minmax(0, 1fr) max-content;
+  }
+
+  .pomoro-page aside span.tabular-nums {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 767px) {
+  .pomoro-gallery .gallery-toolbar {
+    padding: 16px;
+  }
+
+  .pomoro-gallery-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

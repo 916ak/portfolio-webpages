@@ -35,7 +35,10 @@
     let nextButton = root.querySelector('[data-gallery-next]');
     let indicators = root.querySelector('[data-gallery-indicators]');
     let status = root.querySelector('[data-gallery-status]');
+    let caption = root.querySelector('[data-gallery-caption]');
+    let tag = root.querySelector('[data-gallery-tag]');
     let toolbar = root.querySelector('.gallery-toolbar');
+    const plainCounter = root.getAttribute('data-gallery-counter') === 'plain';
 
     if (!toolbar) {
       toolbar = document.createElement('div');
@@ -165,9 +168,23 @@
 
     function updateUI() {
       const total = slides.length;
-      status.textContent = pad(currentIndex + 1) + ' / ' + pad(total);
+      status.textContent = plainCounter
+        ? (currentIndex + 1) + ' / ' + total
+        : pad(currentIndex + 1) + ' / ' + pad(total);
       prevButton.disabled = currentIndex === 0;
       nextButton.disabled = currentIndex === total - 1;
+
+      if (caption) {
+        const captionText = slides[currentIndex].getAttribute('data-caption') || '';
+        caption.textContent = captionText;
+        caption.hidden = !captionText;
+      }
+
+      if (tag) {
+        const tagText = slides[currentIndex].getAttribute('data-tag') || '';
+        tag.textContent = tagText;
+        tag.hidden = !tagText;
+      }
 
       Array.from(indicators.children).forEach(function (indicator, index) {
         if (index === currentIndex) {

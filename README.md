@@ -17,7 +17,11 @@ portfolio webpages/
 ├── css/
 │   ├── styles.css             Compiled production CSS
 │   ├── gallery.css            Reusable gallery styles
-│   └── case-study.css         Case-study layout styles
+│   ├── pomoro.css             Pomoro case-study layout
+│   ├── elle-decor.css         ELLE Decor case-study layout
+│   ├── internships.css        Internships case-study layout
+│   ├── house-of-iris.css      House of Iris case-study layout
+│   └── case-study.css         Retained legacy stylesheet, not used by live pages
 ├── js/
 │   ├── nav.js                 Header, mobile menu, and navigation state
 │   ├── home.js                Homepage interactions

@@ -1,0 +1,245 @@
+/* Shared case-study layout. Homepage styles stay in css/styles.css. */
+
+.case-study-page {
+  background: #F8F2D8;
+  color: #1400C4;
+}
+
+.case-study-main {
+  flex: 1;
+}
+
+.case-hero {
+  border-bottom: 1px solid #1400C4;
+}
+
+.case-hero-inner,
+.case-section-inner,
+.case-pager-inner {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.case-kicker-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #CCC7AE;
+}
+
+.case-kicker-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.case-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.case-hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 46rem;
+}
+
+.case-meta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 24px;
+  background: #FFFCF3;
+  border: 1px solid #1400C4;
+}
+
+.case-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.case-section {
+  border-bottom: 1px solid #1400C4;
+}
+
+.case-section-paper {
+  background: #FFFCF3;
+}
+
+.case-section-blue {
+  background: #1400C4;
+  color: #F8F2D8;
+}
+
+.case-section-orange {
+  background: #FE5105;
+  color: #1E1C0C;
+}
+
+.case-prose {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 46rem;
+}
+
+.case-work-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #1400C4;
+}
+
+.case-work-list li {
+  padding: 16px 0;
+  border-bottom: 1px solid #CCC7AE;
+}
+
+.case-skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-skill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border: 1px solid #1400C4;
+  background: #FFFCF3;
+  color: #1400C4;
+}
+
+.case-experience-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.case-experience-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px;
+  background: #FFFCF3;
+  border: 1px solid #1400C4;
+}
+
+.case-gallery-block {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.case-gallery-block + .case-gallery-block {
+  margin-top: 48px;
+}
+
+.case-study-page .gallery {
+  --gallery-stage-height: min(58vh, 620px);
+}
+
+.case-pager {
+  background: #FFFCF3;
+  border-bottom: 1px solid #1400C4;
+}
+
+.case-pager-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.case-pager-link {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 120px;
+  padding: 24px;
+  border: 1px solid #1400C4;
+  background: #F8F2D8;
+  color: #1400C4;
+  text-decoration: none;
+}
+
+.case-pager-link:hover {
+  background: #1400C4;
+  color: #F8F2D8;
+}
+
+.case-pager-link:focus-visible {
+  outline: 2px solid #FE5105;
+  outline-offset: 2px;
+}
+
+.case-pager-next {
+  text-align: left;
+}
+
+.case-return {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+@media (min-width: 768px) {
+  .case-hero-inner,
+  .case-section-inner,
+  .case-pager-inner {
+    padding: 96px 48px;
+  }
+
+  .case-hero-grid {
+    grid-template-columns: minmax(0, 1.4fr) minmax(16rem, 0.8fr);
+    align-items: end;
+  }
+
+  .case-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .case-work-list {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 32px;
+  }
+
+  .case-experience-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .case-pager-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .case-pager-next {
+    text-align: right;
+    align-items: flex-end;
+  }
+}
+
+@media (max-width: 767px) {
+  .case-study-page .gallery {
+    --gallery-stage-height: min(54vh, 480px);
+  }
+
+  .case-pager-inner {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+}

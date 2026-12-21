@@ -1,0 +1,14 @@
+{
+  "name": "akshada-thorat-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static portfolio website for Akshada Thorat",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/styles.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./css/styles.css --watch",
+    "dev:css": "tailwindcss -i ./src/input.css -o ./css/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

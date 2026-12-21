@@ -1,0 +1,879 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akshada Thorat | Brand &amp; Marketing Strategist | The Art of the Next Move</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-white': '#F8F2D8',
+        'on-warm-white': '#1400C4',
+        'blue-bonnet': '#1400C4',
+        'on-blue-bonnet': '#F8F2D8',
+        'blaze-orange': '#FE5105',
+        'on-blaze-orange': '#1E1C0C',
+        'surface': '#F8F2D8',
+        'on-surface': '#1400C4',
+        'surface-container': '#E9E3C9',
+        'on-surface-container': '#1400C4',
+        'surface-paper': '#FFFCF3',
+        'on-surface-paper': '#1E1C0C',
+        'ink-muted': '#333120',
+        'outline': '#1400C4',
+        'outline-variant': '#CCC7AE',
+        'blue-tint': '#E1E0FF',
+        'orange-tint': '#FFDBD0',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '2px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'accent': ['"Cormorant Garamond"', 'serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'snap': '150ms',
+        'piece-move': '550ms',
+        'square-reveal': '280ms',
+      },
+      transitionDelay: {
+        'snap': '0ms',
+        'piece-move': '100ms',
+        'square-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'piece-move': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'square-reveal': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Chess-inspired opening move animation */
+    @keyframes pieceOpeningMove {
+      0% {
+        opacity: 0;
+        transform: translate(-18px, 18px) scale(0.94);
+      }
+      60% {
+        opacity: 1;
+        transform: translate(2px, -3px) scale(1.01);
+      }
+      100% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+      }
+    }
+
+    @keyframes pathDraw {
+      from { stroke-dashoffset: 220; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    .animate-piece-move {
+      animation: pieceOpeningMove 550ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+    }
+
+    .animate-move-path {
+      stroke-dasharray: 220;
+      animation: pathDraw 700ms cubic-bezier(0.22, 1, 0.36, 1) 250ms both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-piece-move,
+      .animate-move-path {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      .section-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      html {
+        scroll-behavior: auto !important;
+      }
+    }
+
+    .section-reveal {
+      transition: opacity 550ms cubic-bezier(0.22, 1, 0.36, 1), transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .section-reveal.is-pending {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-blaze-orange selection:text-on-blaze-orange">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- A. NAVIGATION -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-bonnet">
+          <span class="inline-flex items-center justify-center w-8 h-8 bg-blue-bonnet text-on-blue-bonnet font-headline text-title-md transition-colors duration-snap ease-snap group-hover:bg-blaze-orange group-hover:text-on-blaze-orange" aria-hidden="true">♞</span>
+          <span class="font-headline text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">Akshada Thorat</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#home" data-nav-link="home" class="nav-link group relative py-gutter-xs font-label text-label-lg text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator inline-block w-2 h-2 bg-blaze-orange transition-transform duration-snap group-hover:scale-125" aria-hidden="true"></span>
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" data-nav-link="about" class="nav-link group relative py-gutter-xs font-label text-label-lg text-ink-muted hover:text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator hidden w-2 h-2 bg-blaze-orange" aria-hidden="true"></span>
+            <span class="w-1.5 h-1.5 bg-blaze-orange opacity-0 group-hover:opacity-100 transition-opacity duration-snap" aria-hidden="true"></span>
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#expertise" data-nav-link="expertise" class="nav-link group relative py-gutter-xs font-label text-label-lg text-ink-muted hover:text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator hidden w-2 h-2 bg-blaze-orange" aria-hidden="true"></span>
+            <span class="w-1.5 h-1.5 bg-blaze-orange opacity-0 group-hover:opacity-100 transition-opacity duration-snap" aria-hidden="true"></span>
+            <span data-design-text-token="label-lg">Expertise</span>
+          </a>
+          <a href="#selected-work" data-nav-link="selected-work" class="nav-link group relative py-gutter-xs font-label text-label-lg text-ink-muted hover:text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator hidden w-2 h-2 bg-blaze-orange" aria-hidden="true"></span>
+            <span class="w-1.5 h-1.5 bg-blaze-orange opacity-0 group-hover:opacity-100 transition-opacity duration-snap" aria-hidden="true"></span>
+            <span data-design-text-token="label-lg">Selected Work</span>
+          </a>
+          <a href="#experience" data-nav-link="experience" class="nav-link group relative py-gutter-xs font-label text-label-lg text-ink-muted hover:text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator hidden w-2 h-2 bg-blaze-orange" aria-hidden="true"></span>
+            <span class="w-1.5 h-1.5 bg-blaze-orange opacity-0 group-hover:opacity-100 transition-opacity duration-snap" aria-hidden="true"></span>
+            <span data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#contact" data-nav-link="contact" class="nav-link group relative py-gutter-xs font-label text-label-lg text-ink-muted hover:text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator hidden w-2 h-2 bg-blaze-orange" aria-hidden="true"></span>
+            <span class="w-1.5 h-1.5 bg-blaze-orange opacity-0 group-hover:opacity-100 transition-opacity duration-snap" aria-hidden="true"></span>
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 bg-surface-paper text-on-surface border border-outline rounded-none">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Drawer -->
+      <div id="mobile-menu" hidden class="md:hidden border-t border-outline bg-surface-paper px-gutter-lg py-gutter-lg">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
+          <a href="#home" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Home</a>
+          <a href="#about" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">About</a>
+          <a href="#expertise" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Expertise</a>
+          <a href="#selected-work" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Selected Work</a>
+          <a href="#experience" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Experience</a>
+          <a href="#contact" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- B. HERO SECTION -->
+      <section id="home" class="border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-lg">
+          <!-- Magazine Masthead Metadata Bar -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-lg mb-gutter-xl border-b border-outline-variant">
+            <div class="flex items-center gap-gutter-md">
+              <span class="px-gutter-sm py-gutter-xs bg-blue-bonnet text-on-blue-bonnet font-label text-label-sm uppercase" data-design-text-token="label-sm">THE ART OF THE NEXT MOVE</span>
+              <span class="font-label text-label-sm text-ink-muted uppercase" data-design-text-token="label-sm">BRAND &amp; MARKETING STRATEGIST</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-block w-2.5 h-2.5 bg-blaze-orange rounded-full" aria-hidden="true"></span>
+              <span class="font-label text-label-sm text-ink-muted uppercase" data-design-text-token="label-sm">PUNE, INDIA · OPENING MOVE E4</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left Editorial Copy Column -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <p class="font-label text-label-lg text-on-surface uppercase tracking-widest" data-design-text-token="label-lg">
+                Strategy meets creativity.
+              </p>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance">
+                Every move tells a <em class="font-accent italic bg-blaze-orange text-on-blaze-orange px-gutter-sm">story.</em>
+              </h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-ink-muted max-w-prose text-pretty">
+                Thoughtful strategy. Intentional creativity. Brands that make their move.
+              </p>
+
+              <!-- Primary & Secondary CTAs (copied from Component Kit) -->
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <!-- COMPONENT: button-primary -->
+                <a href="#selected-work" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-blaze-orange text-on-blaze-orange border border-outline rounded-none font-label text-label-lg uppercase tracking-wider transition-transform duration-snap ease-snap hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-bonnet">
+                  <span data-design-text-token="label-lg">Explore Selected Work</span>
+                </a>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#about" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-surface text-on-surface border border-outline rounded-none font-label text-label-lg uppercase tracking-wider transition-colors duration-snap ease-snap hover:bg-blue-bonnet hover:text-on-blue-bonnet focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blaze-orange">
+                  <span data-design-text-token="label-lg">Get to Know Me</span>
+                </a>
+              </div>
+
+              <!-- Subtle Chess-to-Brand Parallel Strip -->
+              <div class="grid grid-cols-3 gap-gutter-md pt-gutter-lg mt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-ink-muted uppercase block" data-design-text-token="label-sm">01 · POSITIONING</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Claiming the board</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-ink-muted uppercase block" data-design-text-token="label-sm">02 · ANTICIPATION</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Reading culture early</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-ink-muted uppercase block" data-design-text-token="label-sm">03 · EXECUTION</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Deliberate next moves</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Editorial Magazine Cover Visual Composition -->
+            <div class="lg:col-span-5">
+              <div class="relative border border-outline bg-surface-paper p-gutter-md">
+                <!-- Corner Coordinate Markers -->
+                <div class="flex items-center justify-between mb-gutter-sm">
+                  <span class="font-label text-label-sm text-on-surface uppercase" data-design-text-token="label-sm">PORTFOLIO EDITION · NO. 01</span>
+                  <span class="px-gutter-xs py-gutter-xs bg-blue-bonnet text-on-blue-bonnet font-label text-label-sm" data-design-text-token="label-sm">E2 → E4</span>
+                </div>
+
+                <!-- Bespoke Chess Editorial Artwork with Opening Move Animation -->
+                <div class="relative overflow-hidden border border-outline bg-blue-bonnet">
+                  <img src="images/image_1.png" alt="Minimalist cobalt blue and blaze orange sculptural chess pieces on an architectural geometric board" class="w-full aspect-[4/3] object-cover animate-piece-move">
+                  <!-- Subtle SVG Knight/Queen Vector Path Overlay -->
+                  <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 400 300" fill="none" aria-hidden="true">
+                    <path d="M 110 225 L 110 135 L 265 135" stroke="#FE5105" stroke-width="2.5" stroke-dasharray="6 4" class="animate-move-path"></path>
+                    <circle cx="110" cy="225" r="5" fill="#F8F2D8" stroke="#1400C4" stroke-width="2"></circle>
+                    <circle cx="265" cy="135" r="6" fill="#FE5105" stroke="#1400C4" stroke-width="2"></circle>
+                  </svg>
+                </div>
+
+                <!-- Editorial Caption Strip -->
+                <div class="mt-gutter-md flex items-center justify-between gap-gutter-md">
+                  <p class="font-body text-body-md text-ink-muted" data-design-text-token="body-md">
+                    Consumer goods, design media &amp; founder-led brand building.
+                  </p>
+                  <span class="font-label text-label-sm text-on-surface uppercase whitespace-nowrap" data-design-text-token="label-sm">AKSHADA THORAT</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. ABOUT SECTION -->
+      <section id="about" class="bg-surface-paper border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+            <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+              <span class="inline-block self-start px-gutter-sm py-gutter-xs bg-blaze-orange text-on-blaze-orange border border-outline font-label text-label-sm uppercase" data-design-text-token="label-sm">01 · ABOUT</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Curious by nature. <em class="font-accent italic">Strategic</em> by instinct.
+              </h2>
+              <p class="font-label text-label-sm text-ink-muted uppercase" data-design-text-token="label-sm">PUNE, INDIA · BRAND &amp; MARKETING STRATEGIST</p>
+            </div>
+
+            <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <p class="font-body text-body-lg text-ink-muted text-pretty" data-design-text-token="body-lg">
+                  I am a brand and marketing strategist with experience spanning consumer goods, design-oriented media, social media marketing, and end-to-end brand development.
+                </p>
+                <p class="font-body text-body-lg text-ink-muted text-pretty" data-design-text-token="body-lg">
+                  My work sits where analytical positioning meets expressive storytelling, helping brands communicate clearly, earn attention, and feel intentional from their very first touchpoint.
+                </p>
+              </div>
+
+              <!-- Education & Tools Spec Grid -->
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg pt-gutter-lg border-t border-outline-variant">
+                <div class="bg-surface border border-outline p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span class="font-label text-label-sm text-on-surface uppercase" data-design-text-token="label-sm">EDUCATION</span>
+                  <div class="flex flex-col gap-gutter-sm">
+                    <div>
+                      <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">PGDBM in Marketing</p>
+                      <p class="font-body text-body-md text-ink-muted" data-design-text-token="body-md">NMIMS Mumbai</p>
+                    </div>
+                    <div class="pt-gutter-xs border-t border-outline-variant">
+                      <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Bachelor of Management Studies</p>
+                      <p class="font-body text-body-md text-ink-muted" data-design-text-token="body-md">Wilson College Mumbai</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-surface border border-outline p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span class="font-label text-label-sm text-on-surface uppercase" data-design-text-token="label-sm">TOOLS &amp; PLATFORMS</span>
+                  <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs bg-surface-paper border border-outline font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Figma</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-surface-paper border border-outline font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Canva</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-surface-paper border border-outline font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Affinity</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-surface-paper border border-outline font-label text-label-sm text-on-surface" data-design-text-token="label-sm">CapCut</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-surface-paper border border-outline font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Adobe Express</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-surface-paper border border-outline font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Meta Business</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-surface-paper border border-outline font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Framer</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-surface-paper border border-outline font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Notion</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. EXPERTISE SECTION (Interactive 3x3 Chessboard Grid) -->
+      <section id="expertise" class="bg-surface border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-block self-start px-gutter-sm py-gutter-xs bg-blue-bonnet text-on-blue-bonnet font-label text-label-sm uppercase" data-design-text-token="label-sm">02 · CAPABILITIES BOARD</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                Nine squares of <em class="font-accent italic">strategic</em> practice.
+              </h2>
+            </div>
+            <p id="expertise-readout" class="font-body text-body-md text-ink-muted max-w-md text-pretty" data-design-text-token="body-md">
+              Select any square on the board to inspect how strategy and creative execution connect across each discipline.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 border-t border-l border-outline">
+            <!-- Square 1: A3 -->
+            <button type="button" data-expertise-square data-coord="A3" data-note="Defining brand positioning, audience clarity, and differentiated market narratives before creative execution begins." class="expertise-cell group text-left bg-surface-paper text-on-surface border-r border-b border-outline p-gutter-lg transition-colors duration-square-reveal ease-square-reveal hover:bg-blue-bonnet hover:text-on-blue-bonnet focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <span class="px-gutter-xs py-gutter-xs bg-blaze-orange text-on-blaze-orange font-label text-label-sm" data-design-text-token="label-sm">A3</span>
+                <span class="font-label text-label-sm opacity-75 group-hover:opacity-100" data-design-text-token="label-sm">STRATEGY</span>
+              </div>
+              <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Brand Strategy</h3>
+              <p class="font-body text-body-md opacity-85" data-design-text-token="body-md">Positioning, narrative architecture, and intentional market entry.</p>
+            </button>
+
+            <!-- Square 2: B3 -->
+            <button type="button" data-expertise-square data-coord="B3" data-note="Stewarding visual identity, tone of voice, packaging, and cross-channel consistency as a brand grows." class="expertise-cell group text-left bg-surface-container text-on-surface-container border-r border-b border-outline p-gutter-lg transition-colors duration-square-reveal ease-square-reveal hover:bg-blue-bonnet hover:text-on-blue-bonnet focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <span class="px-gutter-xs py-gutter-xs bg-blue-bonnet text-on-blue-bonnet group-hover:bg-blaze-orange group-hover:text-on-blaze-orange font-label text-label-sm" data-design-text-token="label-sm">B3</span>
+                <span class="font-label text-label-sm opacity-75 group-hover:opacity-100" data-design-text-token="label-sm">STEWARDSHIP</span>
+              </div>
+              <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Brand Management</h3>
+              <p class="font-body text-body-md opacity-85" data-design-text-token="body-md">Cohesive touchpoints across packaging, digital, and print.</p>
+            </button>
+
+            <!-- Square 3: C3 -->
+            <button type="button" data-expertise-square data-coord="C3" data-note="Shaping launch and seasonal campaigns from concept and messaging through visual assets and rollout." class="expertise-cell group text-left bg-surface-paper text-on-surface border-r border-b border-outline p-gutter-lg transition-colors duration-square-reveal ease-square-reveal hover:bg-blue-bonnet hover:text-on-blue-bonnet focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <span class="px-gutter-xs py-gutter-xs bg-blaze-orange text-on-blaze-orange font-label text-label-sm" data-design-text-token="label-sm">C3</span>
+                <span class="font-label text-label-sm opacity-75 group-hover:opacity-100" data-design-text-token="label-sm">CAMPAIGNS</span>
+              </div>
+              <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Campaign Development</h3>
+              <p class="font-body text-body-md opacity-85" data-design-text-token="body-md">Pre-launch momentum, creative direction, and cohesive rollouts.</p>
+            </button>
+
+            <!-- Square 4: A2 -->
+            <button type="button" data-expertise-square data-coord="A2" data-note="Curating VIP outreach, editorial communications, and brand stories that resonate with design and lifestyle audiences." class="expertise-cell group text-left bg-surface-container text-on-surface-container border-r border-b border-outline p-gutter-lg transition-colors duration-square-reveal ease-square-reveal hover:bg-blue-bonnet hover:text-on-blue-bonnet focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <span class="px-gutter-xs py-gutter-xs bg-blue-bonnet text-on-blue-bonnet group-hover:bg-blaze-orange group-hover:text-on-blaze-orange font-label text-label-sm" data-design-text-token="label-sm">A2</span>
+                <span class="font-label text-label-sm opacity-75 group-hover:opacity-100" data-design-text-token="label-sm">OUTREACH</span>
+              </div>
+              <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">PR &amp; Storytelling</h3>
+              <p class="font-body text-body-md opacity-85" data-design-text-token="body-md">Editorial voice, guest curation, and relationship-led outreach.</p>
+            </button>
+
+            <!-- Square 5: B2 (Center Square) -->
+            <button type="button" data-expertise-square data-coord="B2" data-note="Crafting written and visual content that turns brand values into memorable everyday stories." class="expertise-cell group text-left bg-surface-paper text-on-surface border-r border-b border-outline p-gutter-lg transition-colors duration-square-reveal ease-square-reveal hover:bg-blue-bonnet hover:text-on-blue-bonnet focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <span class="px-gutter-xs py-gutter-xs bg-blaze-orange text-on-blaze-orange font-label text-label-sm" data-design-text-token="label-sm">B2</span>
+                <span class="font-label text-label-sm opacity-75 group-hover:opacity-100" data-design-text-token="label-sm">CONTENT</span>
+              </div>
+              <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Content Marketing</h3>
+              <p class="font-body text-body-md opacity-85" data-design-text-token="body-md">Editorial calendars, visual storytelling, and short-form video.</p>
+            </button>
+
+            <!-- Square 6: C2 -->
+            <button type="button" data-expertise-square data-coord="C2" data-note="Building engagement-focused social ecosystems backed by SEO research and audience insight." class="expertise-cell group text-left bg-surface-container text-on-surface-container border-r border-b border-outline p-gutter-lg transition-colors duration-square-reveal ease-square-reveal hover:bg-blue-bonnet hover:text-on-blue-bonnet focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <span class="px-gutter-xs py-gutter-xs bg-blue-bonnet text-on-blue-bonnet group-hover:bg-blaze-orange group-hover:text-on-blaze-orange font-label text-label-sm" data-design-text-token="label-sm">C2</span>
+                <span class="font-label text-label-sm opacity-75 group-hover:opacity-100" data-design-text-token="label-sm">SOCIAL</span>
+              </div>
+              <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Social Media Strategy</h3>
+              <p class="font-body text-body-md opacity-85" data-design-text-token="body-md">Platform-native formats, community rhythm, and SEO research.</p>
+            </button>
+
+            <!-- Square 7: A1 -->
+            <button type="button" data-expertise-square data-coord="A1" data-note="Identifying aligned creators and managing collaborations that feel organic to the brand." class="expertise-cell group text-left bg-surface-paper text-on-surface border-r border-b border-outline p-gutter-lg transition-colors duration-square-reveal ease-square-reveal hover:bg-blue-bonnet hover:text-on-blue-bonnet focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <span class="px-gutter-xs py-gutter-xs bg-blaze-orange text-on-blaze-orange font-label text-label-sm" data-design-text-token="label-sm">A1</span>
+                <span class="font-label text-label-sm opacity-75 group-hover:opacity-100" data-design-text-token="label-sm">CREATORS</span>
+              </div>
+              <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Influencer Partnerships</h3>
+              <p class="font-body text-body-md opacity-85" data-design-text-token="body-md">Creator alignment, briefing, and collaborative campaign delivery.</p>
+            </button>
+
+            <!-- Square 8: B1 -->
+            <button type="button" data-expertise-square data-coord="B1" data-note="Coordinating vendors, budgets, packaging timelines, and website launches with operational precision." class="expertise-cell group text-left bg-surface-container text-on-surface-container border-r border-b border-outline p-gutter-lg transition-colors duration-square-reveal ease-square-reveal hover:bg-blue-bonnet hover:text-on-blue-bonnet focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <span class="px-gutter-xs py-gutter-xs bg-blue-bonnet text-on-blue-bonnet group-hover:bg-blaze-orange group-hover:text-on-blaze-orange font-label text-label-sm" data-design-text-token="label-sm">B1</span>
+                <span class="font-label text-label-sm opacity-75 group-hover:opacity-100" data-design-text-token="label-sm">OPERATIONS</span>
+              </div>
+              <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Marketing Operations</h3>
+              <p class="font-body text-body-md opacity-85" data-design-text-token="body-md">Vendor coordination, budget management, and launch logistics.</p>
+            </button>
+
+            <!-- Square 9: C1 -->
+            <button type="button" data-expertise-square data-coord="C1" data-note="Shaping how audiences feel, remember, and talk about a brand across every subtle detail." class="expertise-cell group text-left bg-surface-paper text-on-surface border-r border-b border-outline p-gutter-lg transition-colors duration-square-reveal ease-square-reveal hover:bg-blue-bonnet hover:text-on-blue-bonnet focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <span class="px-gutter-xs py-gutter-xs bg-blaze-orange text-on-blaze-orange font-label text-label-sm" data-design-text-token="label-sm">C1</span>
+                <span class="font-label text-label-sm opacity-75 group-hover:opacity-100" data-design-text-token="label-sm">PERCEPTION</span>
+              </div>
+              <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Brand Perception</h3>
+              <p class="font-body text-body-md opacity-85" data-design-text-token="body-md">Intentional first impressions and lasting cultural resonance.</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. SELECTED WORK SECTION -->
+      <section id="selected-work" class="bg-surface-paper border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-block self-start px-gutter-sm py-gutter-xs bg-blaze-orange text-on-blaze-orange border border-outline font-label text-label-sm uppercase" data-design-text-token="label-sm">03 · SELECTED WORK</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                Moves in the <em class="font-accent italic">field.</em>
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-ink-muted max-w-md text-pretty" data-design-text-token="body-md">
+              Founder-led brand creation, consumer product launches, design media outreach, and social storytelling.
+            </p>
+          </div>
+
+          <!-- Balanced 2 x 2 Grid: Primary (Pomoro, ELLE Decor) & Supporting (Internships, House of Iris) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+
+            <!-- 1. TOP LEFT: POMORO (Primary Experience · Blue Bonnet) -->
+            <article data-component-id="card-action-featured" data-component-type="card" data-component-variant="action" class="group bg-blue-bonnet text-on-blue-bonnet border border-outline rounded-none flex flex-col justify-between transition-transform duration-snap ease-snap hover:-translate-y-1">
+              <div>
+                <a href="work/pomoro.html" class="block relative aspect-[16/10] bg-surface-container border-b border-outline overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+                  <img src="images/image_2.png" alt="Behind-the-scenes Pomoro product shoot and creative direction session with the team reviewing product visuals at the workstation" class="w-full h-full object-cover object-[50%_48%] transition-transform duration-piece-move ease-piece-move group-hover:scale-[1.03]">
+                  <div class="absolute top-gutter-md left-gutter-md">
+                    <span class="px-gutter-sm py-gutter-xs bg-surface text-on-surface border border-outline font-label text-label-sm uppercase" data-design-text-token="label-sm">CONSUMER GOODS · LAUNCH</span>
+                  </div>
+                  <div class="absolute top-gutter-md right-gutter-md flex items-center gap-gutter-xs">
+                    <span class="px-gutter-xs py-gutter-xs bg-surface text-on-surface border border-outline font-label text-label-sm" data-design-text-token="label-sm">E4</span>
+                    <span class="w-8 h-8 bg-blaze-orange text-on-blaze-orange border border-outline flex items-center justify-center font-headline text-title-md transition-transform duration-snap ease-snap group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true">♞</span>
+                  </div>
+                </a>
+
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-headline-lg-mobile md:text-headline-md text-on-blue-bonnet" data-design-text-token="headline-md">
+                      <a href="work/pomoro.html" class="hover:underline">Pomoro</a>
+                    </h3>
+                    <span class="font-label text-label-sm text-blue-tint uppercase" data-design-text-token="label-sm">September 2025 – November 2026</span>
+                  </div>
+                  <p class="font-body text-body-md text-blue-tint text-pretty" data-design-text-token="body-md">
+                    Leading brand and marketing strategy from pre-launch through product launch, managing operations, budgets, content, advertising, packaging and vendor coordination, website build and go-live, and brand collateral.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="px-gutter-lg py-gutter-md border-t border-warm-white/25 flex items-center justify-between">
+                <a href="work/pomoro.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-blue-bonnet hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+                  <span data-design-text-token="label-lg">View Case Study</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <span class="px-gutter-xs py-gutter-xs bg-blaze-orange text-on-blaze-orange font-label text-label-sm uppercase" data-design-text-token="label-sm">CURRENT ROLE</span>
+              </footer>
+            </article>
+
+            <!-- 2. TOP RIGHT: ELLE DECOR (Primary Experience · Blue Bonnet) -->
+            <article data-component-id="card-action-featured" data-component-type="card" data-component-variant="action" class="group bg-blue-bonnet text-on-blue-bonnet border border-outline rounded-none flex flex-col justify-between transition-transform duration-snap ease-snap hover:-translate-y-1">
+              <div>
+                <a href="work/elle-decor.html" class="block relative aspect-[16/10] bg-surface-container border-b border-outline overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+                  <img src="images/image_3.png" alt="Sculptural painted exhibition chair on a gallery plinth photographed at an India Design ID showcase" class="w-full h-full object-cover object-[50%_58%] transition-transform duration-piece-move ease-piece-move group-hover:scale-[1.03]">
+                  <div class="absolute top-gutter-md left-gutter-md">
+                    <span class="px-gutter-sm py-gutter-xs bg-surface text-on-surface border border-outline font-label text-label-sm uppercase" data-design-text-token="label-sm">DESIGN MEDIA · F4</span>
+                  </div>
+                  <div class="absolute top-gutter-md right-gutter-md flex items-center gap-gutter-xs">
+                    <span class="px-gutter-xs py-gutter-xs bg-surface text-on-surface border border-outline font-label text-label-sm" data-design-text-token="label-sm">F4</span>
+                    <span class="w-8 h-8 bg-blaze-orange text-on-blaze-orange border border-outline flex items-center justify-center font-headline text-title-md transition-transform duration-snap ease-snap group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true">♜</span>
+                  </div>
+                </a>
+
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-headline-lg-mobile md:text-headline-md text-on-blue-bonnet" data-design-text-token="headline-md">
+                      <a href="work/elle-decor.html" class="hover:underline">ELLE Decor</a>
+                    </h3>
+                    <span class="font-label text-label-sm text-blue-tint uppercase" data-design-text-token="label-sm">December 2024 – April 2025</span>
+                  </div>
+                  <p class="font-body text-body-md text-blue-tint text-pretty" data-design-text-token="body-md">
+                    Outreach Executive for India Design ID, managing brand communication, curating VIP guest lists, and designing outreach assets aligned with ELLE Decor brand standards.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="px-gutter-lg py-gutter-md border-t border-warm-white/25 flex items-center justify-between">
+                <a href="work/elle-decor.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-blue-bonnet hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+                  <span data-design-text-token="label-lg">View Case Study</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <span class="font-label text-label-sm text-blue-tint uppercase" data-design-text-token="label-sm">PR &amp; EVENTS</span>
+              </footer>
+            </article>
+
+            <!-- 3. BOTTOM LEFT: INTERNSHIPS (Consolidated Early Experience · Warm White) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface text-on-surface border border-outline rounded-none flex flex-col justify-between transition-transform duration-snap ease-snap hover:-translate-y-1">
+              <div>
+                <!-- Composite Editorial Split: Artha Group, Kesari Awyddings, Samara Group -->
+                <a href="work/internships.html" aria-label="View Internships Case Study" class="block relative aspect-[16/10] bg-surface-container border-b border-outline overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+                  <!-- Left Diagonal: Artha Group -->
+                  <div class="absolute inset-0 flex items-center justify-start" style="background-color: #000000; clip-path: polygon(0 0, 38% 0, 28% 100%, 0 100%);">
+                    <div class="w-[33%] h-full pt-gutter-lg pb-gutter-sm px-gutter-sm flex items-center justify-center">
+                      <img src="images/internships/artha/artha-00.jpg" alt="Artha Group black and gold emblem" class="w-full h-full object-contain transition-transform duration-piece-move ease-piece-move group-hover:scale-[1.04]">
+                    </div>
+                  </div>
+
+                  <!-- Center Diagonal: Kesari Awyddings -->
+                  <div class="absolute inset-0 flex items-center justify-center" style="background-color: #CE1C22; clip-path: polygon(38% 0, 72% 0, 62% 100%, 28% 100%);">
+                    <div class="w-[32%] h-full pt-gutter-lg pb-gutter-sm px-gutter-sm flex items-center justify-center">
+                      <img src="images/internships/kesari/kesari-00.jpg" alt="Kesari Awyddings brand mark in white on crimson" class="w-full h-full object-contain transition-transform duration-piece-move ease-piece-move group-hover:scale-[1.04]">
+                    </div>
+                  </div>
+
+                  <!-- Right Diagonal: Samara Group -->
+                  <div class="absolute inset-0 flex items-center justify-end" style="background-color: #FFFFFF; clip-path: polygon(72% 0, 100% 0, 100% 100%, 62% 100%);">
+                    <div class="w-[33%] h-full pt-gutter-lg pb-gutter-sm px-gutter-sm flex items-center justify-center">
+                      <img src="images/internships/samara/samara-00.png" alt="Samara Group brand emblem" class="w-full h-full object-contain transition-transform duration-piece-move ease-piece-move group-hover:scale-[1.04]">
+                    </div>
+                  </div>
+
+                  <!-- Crisp Editorial Diagonal Seams -->
+                  <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="pointer-events-none absolute inset-0 w-full h-full" aria-hidden="true">
+                    <line x1="38" y1="0" x2="28" y2="100" stroke="#1400C4" stroke-width="1.5" vector-effect="non-scaling-stroke"></line>
+                    <line x1="72" y1="0" x2="62" y2="100" stroke="#1400C4" stroke-width="1.5" vector-effect="non-scaling-stroke"></line>
+                  </svg>
+
+                  <div class="pointer-events-none absolute top-gutter-md left-gutter-md z-10">
+                    <span class="px-gutter-sm py-gutter-xs bg-surface text-on-surface border border-outline font-label text-label-sm uppercase" data-design-text-token="label-sm">EARLY EXPERIENCE · G5–H6</span>
+                  </div>
+                  <div class="pointer-events-none absolute top-gutter-md right-gutter-md z-10">
+                    <span class="w-8 h-8 bg-blue-bonnet text-on-blue-bonnet border border-outline flex items-center justify-center font-headline text-title-md transition-transform duration-snap ease-snap group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:bg-blaze-orange group-hover:text-on-blaze-orange" aria-hidden="true">♝</span>
+                  </div>
+                </a>
+
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-headline-lg-mobile md:text-headline-md text-on-surface" data-design-text-token="headline-md">
+                      <a href="work/internships.html" class="hover:underline">Internships</a>
+                    </h3>
+                    <span class="font-label text-label-sm text-ink-muted uppercase" data-design-text-token="label-sm">Artha Group · Kesari Awyddings · Samara Group</span>
+                  </div>
+                  <p class="font-body text-body-md text-ink-muted text-pretty" data-design-text-token="body-md">
+                    Early career experience across social media strategy, corporate communication, content creation, and marketing collateral for venture capital, events, and digital media teams.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="px-gutter-lg py-gutter-md border-t border-outline flex items-center justify-between bg-surface-paper">
+                <a href="work/internships.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+                  <span data-design-text-token="label-lg">View Case Study</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <span class="font-label text-label-sm text-ink-muted uppercase" data-design-text-token="label-sm">2022 – 2024</span>
+              </footer>
+            </article>
+
+            <!-- 4. BOTTOM RIGHT: HOUSE OF IRIS (Founder-Created Brand · Blaze Orange) -->
+            <article data-component-id="card-action-featured" data-component-type="card" data-component-variant="action" class="group bg-blaze-orange text-warm-white border border-outline rounded-none flex flex-col justify-between transition-transform duration-snap ease-snap hover:-translate-y-1">
+              <div>
+                <a href="work/house-of-iris.html" class="block relative aspect-[16/10] bg-surface-container border-b border-outline overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-bonnet">
+                  <img src="images/image_4.png" alt="House of Iris sculptural gold jewellery pieces resting on an ivory and antique gold bangle against a dark textured backdrop" class="w-full h-full object-cover object-[50%_58%] transition-transform duration-piece-move ease-piece-move group-hover:scale-[1.03]">
+                  <div class="absolute top-gutter-md left-gutter-md">
+                    <span class="px-gutter-sm py-gutter-xs bg-surface text-on-surface border border-outline font-label text-label-sm uppercase" data-design-text-token="label-sm">FOUNDER-CREATED · EARLY STAGE</span>
+                  </div>
+                  <div class="absolute top-gutter-md right-gutter-md flex items-center gap-gutter-xs">
+                    <span class="px-gutter-xs py-gutter-xs bg-surface text-on-surface border border-outline font-label text-label-sm" data-design-text-token="label-sm">D5</span>
+                    <span class="w-8 h-8 bg-blue-bonnet text-on-blue-bonnet border border-outline flex items-center justify-center font-headline text-title-md transition-transform duration-snap ease-snap group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true">♛</span>
+                  </div>
+                </a>
+
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-headline-lg-mobile md:text-headline-md text-warm-white" data-design-text-token="headline-md">
+                      <a href="work/house-of-iris.html" class="hover:underline">House of Iris</a>
+                    </h3>
+                    <span class="font-label text-label-sm text-warm-white uppercase" data-design-text-token="label-sm">Fine Diamond Jewellery · Brand Creation</span>
+                  </div>
+                  <p class="font-body text-body-md text-warm-white text-pretty" data-design-text-token="body-md">
+                    A luxury diamond jewellery brand created by me. Built from the ground up with substantial work across brand identity, storytelling, and product presentation.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="px-gutter-lg py-gutter-md border-t border-warm-white/30 flex flex-wrap items-center justify-between gap-gutter-md">
+                <a href="work/house-of-iris.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-warm-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-bonnet">
+                  <span data-design-text-token="label-lg">View Case Study</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="#contact" class="font-label text-label-sm text-warm-white uppercase underline underline-offset-4" data-design-text-token="label-sm">
+                  Inquire about House of Iris ↗
+                </a>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- F. EXPERIENCE SECTION (Editorial Chronology) -->
+      <section id="experience" class="bg-surface border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+            <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+              <span class="inline-block self-start px-gutter-sm py-gutter-xs bg-blue-bonnet text-on-blue-bonnet font-label text-label-sm uppercase" data-design-text-token="label-sm">04 · EXPERIENCE</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                A chronology of <em class="font-accent italic">deliberate</em> moves.
+              </h2>
+              <p class="font-body text-body-md text-ink-muted text-pretty" data-design-text-token="body-md">
+                From early social media storytelling to multi-channel brand launches and design-world outreach.
+              </p>
+            </div>
+
+            <div class="lg:col-span-8 border-t border-outline">
+              <!-- Row 1: Pomoro -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline items-baseline">
+                <div class="md:col-span-4">
+                  <span class="font-label text-label-sm text-ink-muted uppercase tabular-nums" data-design-text-token="label-sm">SEPTEMBER 2025 – NOVEMBER 2026</span>
+                </div>
+                <div class="md:col-span-4">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Pomoro</h3>
+                </div>
+                <div class="md:col-span-4 flex items-center justify-between gap-gutter-sm">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Marketing &amp; Brand Associate</span>
+                  <span class="inline-block w-2.5 h-2.5 bg-blaze-orange rounded-full shrink-0" aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <!-- Row 2: ELLE Decor -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline items-baseline">
+                <div class="md:col-span-4">
+                  <span class="font-label text-label-sm text-ink-muted uppercase tabular-nums" data-design-text-token="label-sm">DECEMBER 2024 – APRIL 2025</span>
+                </div>
+                <div class="md:col-span-4">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">ELLE Decor</h3>
+                </div>
+                <div class="md:col-span-4">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Outreach Executive</span>
+                </div>
+              </div>
+
+              <!-- Row 3: Artha Group -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline items-baseline">
+                <div class="md:col-span-4">
+                  <span class="font-label text-label-sm text-ink-muted uppercase tabular-nums" data-design-text-token="label-sm">JULY – OCTOBER 2024</span>
+                </div>
+                <div class="md:col-span-4">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Artha Group</h3>
+                </div>
+                <div class="md:col-span-4">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Social Media Analyst Intern</span>
+                </div>
+              </div>
+
+              <!-- Row 4: Kesari Awyddings -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline items-baseline">
+                <div class="md:col-span-4">
+                  <span class="font-label text-label-sm text-ink-muted uppercase tabular-nums" data-design-text-token="label-sm">APRIL – MAY 2024</span>
+                </div>
+                <div class="md:col-span-4">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Kesari Awyddings</h3>
+                </div>
+                <div class="md:col-span-4">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Marketing Intern</span>
+                </div>
+              </div>
+
+              <!-- Row 5: Samara Group -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline items-baseline">
+                <div class="md:col-span-4">
+                  <span class="font-label text-label-sm text-ink-muted uppercase tabular-nums" data-design-text-token="label-sm">MARCH 2022 – MAY 2023</span>
+                </div>
+                <div class="md:col-span-4">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Samara Group</h3
+                </div>
+                <div class="md:col-span-4">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Social Media Intern</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. CONTACT SECTION ("Your Move") -->
+      <section id="contact" class="bg-blue-bonnet text-on-blue-bonnet">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-sm py-gutter-xs bg-blaze-orange text-on-blaze-orange font-label text-label-sm uppercase">
+                <span class="inline-block w-2 h-2 bg-on-blaze-orange rounded-full" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">05 · YOUR MOVE</span>
+              </div>
+
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-blue-bonnet text-balance" data-design-text-token="display-lg">
+                Have a move in mind? <em class="font-accent italic">Let&#39;s talk.</em>
+              </h2>
+
+              <p class="font-body text-body-lg text-blue-tint max-w-prose text-pretty" data-design-text-token="body-lg">
+                Open to brand strategy roles, marketing collaborations, and conversations about thoughtful brand building in Pune and beyond.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <a href="mailto:akshada.iris@gmail.com" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md bg-blaze-orange text-on-blaze-orange border border-surface rounded-none font-label text-label-lg uppercase tracking-wider transition-transform duration-snap ease-snap hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-surface">
+                  <span data-design-text-token="label-lg">Send an Email</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/akshada-punekar-674303250/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md bg-blue-bonnet text-on-blue-bonnet border border-surface rounded-none font-label text-label-lg uppercase tracking-wider transition-colors duration-snap ease-snap hover:bg-surface hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-blaze-orange">
+                  <span data-design-text-token="label-lg">Connect on LinkedIn</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Playful "Your Move" Interactive Mini-Board -->
+            <div class="lg:col-span-5">
+              <div class="bg-surface text-on-surface border border-surface p-gutter-lg">
+                <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                  <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">YOUR MOVE · CONVERSATION CUES</span>
+                  <span id="move-status" class="font-label text-label-sm text-ink-muted uppercase tabular-nums" data-design-text-token="label-sm">♞ B3 · GENERAL</span>
+                </div>
+                <div class="grid grid-cols-4 border-t border-l border-outline" role="group" aria-label="Interactive conversation prompt chessboard">
+                  <button type="button" data-move-square="A4" data-move-topic="Brand Launches" data-move-prompt="Opening move. Let&#39;s shape positioning, messaging, and a launch plan from the ground up." class="your-move-sq aspect-square bg-surface-paper border-r border-b border-outline flex flex-col items-center justify-center gap-0.5 font-label text-label-sm hover:bg-blaze-orange hover:text-on-blaze-orange transition-colors duration-snap focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-bonnet">
+                    <span>A4</span>
+                    <span class="text-[10px] opacity-70 uppercase tracking-tighter">Launch</span>
+                  </button>
+                  <button type="button" data-move-square="B4" data-move-topic="Brand Launches" data-move-prompt="Pre-launch strategy, packaging, or first-touchpoint storytelling. Let&#39;s map the opening." class="your-move-sq aspect-square bg-surface-container border-r border-b border-outline flex flex-col items-center justify-center gap-0.5 font-label text-label-sm hover:bg-blaze-orange hover:text-on-blaze-orange transition-colors duration-snap focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-bonnet">
+                    <span>B4</span>
+                    <span class="text-[10px] opacity-70 uppercase tracking-tighter">Brand</span>
+                  </button>
+                  <button type="button" data-move-square="C4" data-move-topic="Creative Collaborations" data-move-prompt="Knight&#39;s fork. Editorial campaigns, visual storytelling, or cross-disciplinary creative work." class="your-move-sq aspect-square bg-surface-paper border-r border-b border-outline flex flex-col items-center justify-center gap-0.5 font-label text-label-sm hover:bg-blaze-orange hover:text-on-blaze-orange transition-colors duration-snap focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-bonnet">
+                    <span>C4</span>
+                    <span class="text-[10px] opacity-70 uppercase tracking-tighter">Collab</span>
+                  </button>
+                  <button type="button" data-move-square="D4" data-move-topic="Creative Collaborations" data-move-prompt="Looking for a sharp creative partner on content, PR, or design-led outreach? Let&#39;s pair up." class="your-move-sq aspect-square bg-surface-container border-r border-b border-outline flex flex-col items-center justify-center gap-0.5 font-label text-label-sm hover:bg-blaze-orange hover:text-on-blaze-orange transition-colors duration-snap focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-bonnet">
+                    <span>D4</span>
+                    <span class="text-[10px] opacity-70 uppercase tracking-tighter">Create</span>
+                  </button>
+
+                  <button type="button" data-move-square="A3" data-move-topic="Marketing Challenges" data-move-prompt="Midgame shift. Untangling brand perception, social growth, or campaign execution together." class="your-move-sq aspect-square bg-surface-container border-r border-b border-outline flex flex-col items-center justify-center gap-0.5 font-label text-label-sm hover:bg-blaze-orange hover:text-on-blaze-orange transition-colors duration-snap focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-bonnet">
+                    <span>A3</span>
+                    <span class="text-[10px] opacity-70 uppercase tracking-tighter">Strategy</span>
+                  </button>
+                  <button type="button" data-move-square="B3" data-move-topic="General Conversations" data-move-prompt="Always up for a thoughtful chat over coffee in Pune, or a quick note from anywhere." class="your-move-sq aspect-square bg-blaze-orange text-on-blaze-orange border-r border-b border-outline flex flex-col items-center justify-center gap-0.5 font-label text-label-sm transition-colors duration-snap focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-bonnet" aria-label="Knight on B3: General Conversations" aria-pressed="true">
+                    <span class="font-headline text-title-lg leading-none">♞</span>
+                  </button>
+                  <button type="button" data-move-square="C3" data-move-topic="Marketing Challenges" data-move-prompt="Need fresh eyes on a marketing bottleneck or audience narrative? Put the problem on the board." class="your-move-sq aspect-square bg-surface-container border-r border-b border-outline flex flex-col items-center justify-center gap-0.5 font-label text-label-sm hover:bg-blaze-orange hover:text-on-blaze-orange transition-colors duration-snap focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-bonnet">
+                    <span>C3</span>
+                    <span class="text-[10px] opacity-70 uppercase tracking-tighter">Growth</span>
+                  </button>
+                  <button type="button" data-move-square="D3" data-move-topic="General Conversations" data-move-prompt="Curious about House of Iris, my work at Pomoro, or just saying hello? Your move." class="your-move-sq aspect-square bg-surface-paper border-r border-b border-outline flex flex-col items-center justify-center gap-0.5 font-label text-label-sm hover:bg-blaze-orange hover:text-on-blaze-orange transition-colors duration-snap focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-bonnet">
+                    <span>D3</span>
+                    <span class="text-[10px] opacity-70 uppercase tracking-tighter">Hello</span>
+                  </button>
+                </div>
+                <div class="mt-gutter-md pt-gutter-sm border-t border-outline-variant flex flex-col gap-1">
+                  <span id="move-topic" class="font-label text-label-sm text-on-surface uppercase tracking-wider" data-design-text-token="label-sm">General Conversations</span>
+                  <p id="move-caption" class="font-body text-body-md text-ink-muted text-pretty" data-design-text-token="body-md">
+                    Always up for a thoughtful chat over coffee in Pune, or a quick note from anywhere.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-surface text-on-surface border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Akshada Thorat</span>
+          <span class="font-label text-label-sm text-ink-muted uppercase" data-design-text-token="label-sm">PUNE, INDIA</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#about" class="font-label text-label-sm text-on-surface uppercase hover:underline" data-design-text-token="label-sm">About</a>
+          <a href="#expertise" class="font-label text-label-sm text-on-surface uppercase hover:underline" data-design-text-token="label-sm">Expertise</a>
+          <a href="#selected-work" class="font-label text-label-sm text-on-surface uppercase hover:underline" data-design-text-token="label-sm">Selected Work</a>
+          <a href="#experience" class="font-label text-label-sm text-on-surface uppercase hover:underline" data-design-text-token="label-sm">Experience</a>
+          <a href="#contact" class="font-label text-label-sm text-on-surface uppercase hover:underline" data-design-text-token="label-sm">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/nav.js"></script>
+  <script src="js/home.js"></script>
+
+
+</body></html>

@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Temporary development files
+reference/gallery-test.html
+*.log
+*.tmp
+.cache/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini

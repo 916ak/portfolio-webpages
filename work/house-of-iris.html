@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>House of Iris | Akshada Thorat</title>
+  <meta name="description" content="Case study of House of Iris, Akshada Thorat’s early-stage independent jewellery venture in brand and creative development.">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/gallery.css">
+  <link rel="stylesheet" href="../css/case-study.css">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="case-study-page bg-surface text-on-surface antialiased selection:bg-blaze-orange selection:text-on-blaze-orange">
+  <div class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../index.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-bonnet">
+          <span class="inline-flex items-center justify-center w-8 h-8 bg-blue-bonnet text-on-blue-bonnet font-headline text-title-md transition-colors duration-snap ease-snap group-hover:bg-blaze-orange group-hover:text-on-blaze-orange" aria-hidden="true">♞</span>
+          <span class="font-headline text-title-lg text-on-surface tracking-tight">Akshada Thorat</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../index.html#home" data-nav-link="home" class="nav-link group relative py-gutter-xs font-label text-label-lg text-ink-muted hover:text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator hidden w-2 h-2 bg-blaze-orange" aria-hidden="true"></span>
+            <span class="w-1.5 h-1.5 bg-blaze-orange opacity-0 group-hover:opacity-100 transition-opacity duration-snap" aria-hidden="true"></span>
+            <span>Home</span>
+          </a>
+          <a href="../index.html#about" data-nav-link="about" class="nav-link group relative py-gutter-xs font-label text-label-lg text-ink-muted hover:text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator hidden w-2 h-2 bg-blaze-orange" aria-hidden="true"></span>
+            <span class="w-1.5 h-1.5 bg-blaze-orange opacity-0 group-hover:opacity-100 transition-opacity duration-snap" aria-hidden="true"></span>
+            <span>About</span>
+          </a>
+          <a href="../index.html#expertise" data-nav-link="expertise" class="nav-link group relative py-gutter-xs font-label text-label-lg text-ink-muted hover:text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator hidden w-2 h-2 bg-blaze-orange" aria-hidden="true"></span>
+            <span class="w-1.5 h-1.5 bg-blaze-orange opacity-0 group-hover:opacity-100 transition-opacity duration-snap" aria-hidden="true"></span>
+            <span>Expertise</span>
+          </a>
+          <a href="../index.html#selected-work" data-nav-link="selected-work" class="nav-link group relative py-gutter-xs font-label text-label-lg text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap" aria-current="true">
+            <span class="nav-indicator inline-block w-2 h-2 bg-blaze-orange transition-transform duration-snap group-hover:scale-125" aria-hidden="true"></span>
+            <span>Selected Work</span>
+          </a>
+          <a href="../index.html#experience" data-nav-link="experience" class="nav-link group relative py-gutter-xs font-label text-label-lg text-ink-muted hover:text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator hidden w-2 h-2 bg-blaze-orange" aria-hidden="true"></span>
+            <span class="w-1.5 h-1.5 bg-blaze-orange opacity-0 group-hover:opacity-100 transition-opacity duration-snap" aria-hidden="true"></span>
+            <span>Experience</span>
+          </a>
+          <a href="../index.html#contact" data-nav-link="contact" class="nav-link group relative py-gutter-xs font-label text-label-lg text-ink-muted hover:text-on-surface flex items-center gap-gutter-xs transition-colors duration-snap ease-snap">
+            <span class="nav-indicator hidden w-2 h-2 bg-blaze-orange" aria-hidden="true"></span>
+            <span class="w-1.5 h-1.5 bg-blaze-orange opacity-0 group-hover:opacity-100 transition-opacity duration-snap" aria-hidden="true"></span>
+            <span>Contact</span>
+          </a>
+        </nav>
+
+        <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 bg-surface-paper text-on-surface border border-outline rounded-none">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-menu" hidden class="md:hidden border-t border-outline bg-surface-paper px-gutter-lg py-gutter-lg">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
+          <a href="../index.html#home" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Home</a>
+          <a href="../index.html#about" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">About</a>
+          <a href="../index.html#expertise" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Expertise</a>
+          <a href="../index.html#selected-work" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Selected Work</a>
+          <a href="../index.html#experience" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">Experience</a>
+          <a href="../index.html#contact" class="mobile-nav-link font-label text-label-lg text-on-surface py-gutter-xs">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="case-study-main">
+      <section class="case-hero bg-blaze-orange text-on-blaze-orange">
+        <div class="case-hero-inner">
+          <div class="case-kicker-row">
+            <div class="case-kicker-group">
+              <span class="px-gutter-sm py-gutter-xs bg-surface text-on-surface border border-outline font-label text-label-sm uppercase">Founder-Created · Early Stage</span>
+              <span class="font-label text-label-sm uppercase">Independent venture</span>
+            </div>
+            <span class="px-gutter-xs py-gutter-xs bg-surface text-on-surface border border-outline font-label text-label-sm">D5</span>
+          </div>
+
+          <div class="case-hero-grid">
+            <div class="case-hero-copy">
+              <p class="font-label text-label-sm uppercase">Case Study</p>
+              <h1 class="font-headline text-display-lg-mobile md:text-display-lg">House of Iris</h1>
+              <p class="font-accent italic text-headline-md">A first independent project in jewellery, visualisation and brand presentation.</p>
+              <p class="font-body text-body-lg">I come from a jeweller's family, so jewellery and its craftsmanship have always been familiar to me. I created House of Iris as my first independent project to explore my skills in visualisation, design and product presentation.</p>
+              <p class="font-body text-body-lg">I wanted to explore how jewellery could be presented in a way that communicated more than just what a piece looked like. It was about conveying its value, character and appeal. Through this project, I also had the opportunity to interact with a small number of high-end jewellery clients.</p>
+            </div>
+
+            <aside class="case-meta bg-surface text-on-surface">
+              <div class="case-meta-item">
+                <span class="font-label text-label-sm text-ink-muted uppercase">Role</span>
+                <span class="font-title text-title-md">Founder | Brand &amp; Creative Development</span>
+              </div>
+              <div class="case-meta-item">
+                <span class="font-label text-label-sm text-ink-muted uppercase">Type</span>
+                <span class="font-title text-title-md">Independent venture</span>
+              </div>
+              <div class="case-meta-item">
+                <span class="font-label text-label-sm text-ink-muted uppercase">Status</span>
+                <span class="font-title text-title-md">Early-stage, not commercially launched</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section-inner">
+          <span class="inline-block px-gutter-sm py-gutter-xs bg-blue-bonnet text-on-blue-bonnet font-label text-label-sm uppercase mb-gutter-lg">The Venture</span>
+          <div class="case-prose">
+            <p class="font-body text-body-lg text-ink-muted">House of Iris is an early-stage independent venture. It had limited sales through personal networks and was not commercially launched.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section case-section-paper">
+        <div class="case-section-inner">
+          <span class="inline-block px-gutter-sm py-gutter-xs bg-blaze-orange text-on-blaze-orange border border-outline font-label text-label-sm uppercase mb-gutter-lg">What I Worked On</span>
+          <ul class="case-work-list">
+            <li class="font-body text-body-md text-ink-muted">Creating the brand identity and visual direction.</li>
+            <li class="font-body text-body-md text-ink-muted">Jewellery presentation and product visualisation.</li>
+            <li class="font-body text-body-md text-ink-muted">Creative development.</li>
+            <li class="font-body text-body-md text-ink-muted">Product imagery and presentation material.</li>
+            <li class="font-body text-body-md text-ink-muted">Exploring positioning and ways to showcase luxury jewellery.</li>
+            <li class="font-body text-body-md text-ink-muted">Client interaction.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section-inner">
+          <div class="case-gallery-block">
+            <div>
+              <span class="inline-block px-gutter-sm py-gutter-xs bg-blue-bonnet text-on-blue-bonnet font-label text-label-sm uppercase mb-gutter-md">Gallery</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-md">Identity, presentation and jewellery.</h2>
+            </div>
+            <section class="gallery" data-gallery aria-label="House of Iris gallery">
+              <div class="gallery-viewport">
+                <div class="gallery-track" tabindex="0">
+                  <figure class="gallery-slide"><img src="../images/house-of-iris/house-of-iris-00.png" alt="House of Iris material and care card describing 92.5 sterling silver with 916 gold coat"></figure>
+                  <figure class="gallery-slide"><img src="../images/house-of-iris/house-of-iris-01.jpg" alt="House of Iris monogram construction drawing with width and line measurements"></figure>
+                  <figure class="gallery-slide"><img src="../images/house-of-iris/house-of-iris-02.jpg" alt="House of Iris gold AC monogram earrings resting on an ivory and gold bangle"></figure>
+                </div>
+              </div>
+              <div class="gallery-toolbar">
+                <div class="gallery-controls">
+                  <button type="button" data-gallery-prev>Previous</button>
+                  <p class="gallery-status" data-gallery-status aria-live="polite"></p>
+                  <button type="button" data-gallery-next>Next</button>
+                </div>
+                <div class="gallery-indicators" data-gallery-indicators></div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section case-section-paper">
+        <div class="case-section-inner">
+          <span class="inline-block px-gutter-sm py-gutter-xs bg-blaze-orange text-on-blaze-orange border border-outline font-label text-label-sm uppercase mb-gutter-lg">What I Took Away</span>
+          <div class="case-prose">
+            <p class="font-body text-body-lg text-ink-muted">Looking beyond the product itself. Thoughtful presentation, context and storytelling can help communicate value. This project gave me a foundation in building and presenting a brand from scratch.</p>
+          </div>
+        </div>
+      </section>
+
+      <nav class="case-pager" aria-label="Case study navigation">
+        <div class="case-pager-inner">
+          <div class="case-pager-grid">
+            <a href="internships.html" class="case-pager-link">
+              <span class="font-label text-label-sm uppercase">Previous project</span>
+              <span class="font-headline text-headline-md">Internships</span>
+            </a>
+            <a href="pomoro.html" class="case-pager-link case-pager-next">
+              <span class="font-label text-label-sm uppercase">Next project</span>
+              <span class="font-headline text-headline-md">Pomoro</span>
+            </a>
+          </div>
+          <a href="../index.html#selected-work" class="case-return font-label text-label-lg text-on-surface hover:underline">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            Return to Selected Work
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="bg-surface text-on-surface border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-on-surface">Akshada Thorat</span>
+          <span class="font-label text-label-sm text-ink-muted uppercase">PUNE, INDIA</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../index.html#about" class="font-label text-label-sm text-on-surface uppercase hover:underline">About</a>
+          <a href="../index.html#expertise" class="font-label text-label-sm text-on-surface uppercase hover:underline">Expertise</a>
+          <a href="../index.html#selected-work" class="font-label text-label-sm text-on-surface uppercase hover:underline">Selected Work</a>
+          <a href="../index.html#experience" class="font-label text-label-sm text-on-surface uppercase hover:underline">Experience</a>
+          <a href="../index.html#contact" class="font-label text-label-sm text-on-surface uppercase hover:underline">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../js/nav.js"></script>
+  <script src="../js/gallery.js"></script>
+</body>
+</html>

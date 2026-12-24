@@ -17,6 +17,7 @@
 }
 
 .pomoro-gallery .gallery-viewport {
+  overflow: hidden;
   background: #E9E3C9;
   border: 0;
 }
@@ -30,39 +31,20 @@
   flex: 0 0 92%;
   scroll-snap-align: start;
   min-height: 0;
+  max-height: 540px;
+  aspect-ratio: 16 / 10;
   padding: 0;
   background: #E9E3C9;
 }
 
 .pomoro-gallery .gallery-slide img {
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  max-height: none;
-  aspect-ratio: 16 / 10;
-  max-height: 540px;
-  object-fit: cover;
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
   object-position: center;
-}
-
-.pomoro-gallery .gallery-slide[data-crop="photoshoot"] img {
-  object-position: 50% 48%;
-}
-
-.pomoro-gallery .gallery-slide[data-crop="jars"] img {
-  object-position: 50% 42%;
-}
-
-.pomoro-gallery .gallery-slide[data-crop="pasta"] img {
-  object-position: 50% 42%;
-}
-
-.pomoro-gallery .gallery-slide[data-crop="table"] img {
-  object-position: 50% 58%;
-}
-
-.pomoro-gallery .gallery-slide[data-crop="edit"] img {
-  object-position: 50% 38%;
 }
 
 .pomoro-gallery .gallery-toolbar {
@@ -146,9 +128,6 @@
 @media (min-width: 768px) {
   .pomoro-gallery .gallery-slide {
     flex-basis: 94%;
-  }
-
-  .pomoro-gallery .gallery-slide img {
     aspect-ratio: 16 / 9;
   }
 }
